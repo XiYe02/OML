@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "KG3eoxeK1Z4=",
+  "success": true,
+  "projectFilePath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\FinsTcp.Study\\FinsTcp.Study\\FinsTcp.Study.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\liqia\\.nuget\\packages\\omronfinstcp.net\\3.0.0\\omronfinstcp.net.3.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“OmronFinsTCP.Net 3.0.0”。此包可能与项目不完全兼容。",
+      "projectPath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\FinsTcp.Study\\FinsTcp.Study\\FinsTcp.Study.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\FinsTcp.Study\\FinsTcp.Study\\FinsTcp.Study.csproj",
+      "libraryId": "OmronFinsTCP.Net",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

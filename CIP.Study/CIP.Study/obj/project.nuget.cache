@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "v1XXKCQfH3Y=",
+  "success": true,
+  "projectFilePath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\CIP.Study\\CIP.Study\\CIP.Study.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\liqia\\.nuget\\packages\\libplctag\\1.5.2\\libplctag.1.5.2.nupkg.sha512",
+    "C:\\Users\\liqia\\.nuget\\packages\\libplctag.nativeimport\\1.0.41\\libplctag.nativeimport.1.0.41.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmronFinsTcp.Server", "OmronFinsTcp.Server\OmronFinsTcp.Server.csproj", "{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3883FEFA-5731-4E93-A165-9B1A8B3EAACA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,151 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "libplctag/1.5.2": {
+        "type": "package",
+        "dependencies": {
+          "libplctag.NativeImport": "1.0.41"
+        },
+        "compile": {
+          "lib/netstandard2.0/libplctag.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/libplctag.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "libplctag.NativeImport/1.0.41": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/libplctag.NativeImport.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/libplctag.NativeImport.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "libplctag/1.5.2": {
+      "sha512": "v16WtxKMr6YiPc/ws5C/MdhOvZgLrlDwJ1FQPB4PLrWNpBQXr8fUXaHI12rl3sNyJZ2ocB+zeSPUDFT8zK4pDA==",
+      "type": "package",
+      "path": "libplctag/1.5.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/netstandard2.0/libplctag.dll",
+        "lib/netstandard2.0/libplctag.xml",
+        "libplctag.1.5.2.nupkg.sha512",
+        "libplctag.nuspec",
+        "packageIcon.png"
+      ]
+    },
+    "libplctag.NativeImport/1.0.41": {
+      "sha512": "cm7TXwCMg4lALRtP/XJzxI4db9qYcRPB7kglPfDOqiNE1PQ4O/gOC5KPCwoGhIw07FBKvVDnl5sjbXS3iK2tEw==",
+      "type": "package",
+      "path": "libplctag.nativeimport/1.0.41",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/netstandard2.0/libplctag.NativeImport.dll",
+        "lib/netstandard2.0/libplctag.NativeImport.xml",
+        "libplctag.nativeimport.1.0.41.nupkg.sha512",
+        "libplctag.nativeimport.nuspec",
+        "packageIcon.png"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "libplctag >= 1.5.2"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\liqia\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\CIP.Study\\CIP.Study\\CIP.Study.csproj",
+      "projectName": "CIP.Study",
+      "projectPath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\CIP.Study\\CIP.Study\\CIP.Study.csproj",
+      "packagesPath": "C:\\Users\\liqia\\.nuget\\packages\\",
+      "outputPath": "E:\\上位机系列课程\\第三阶段 上位机通信与应用\\(五)欧姆龙FINS和CIP协议\\源码\\CIP.Study\\CIP.Study\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\liqia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "libplctag": {
+            "target": "Package",
+            "version": "[1.5.2, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WPF": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

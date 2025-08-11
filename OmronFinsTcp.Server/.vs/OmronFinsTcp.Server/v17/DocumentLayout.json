@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u4E94)\u6B27\u59C6\u9F99FINS\u548CCIP\u534F\u8BAE\\\u6E90\u7801\\OmronFinsTcp.Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}|OmronFinsTcp.Server\\OmronFinsTcp.Server.csproj|e:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u4E94)\u6B27\u59C6\u9F99fins\u548Ccip\u534F\u8BAE\\\u6E90\u7801\\omronfinstcp.server\\omronfinstcp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAAF518-61D1-4FBA-8B5D-09216C0E0DA4}|OmronFinsTcp.Server\\OmronFinsTcp.Server.csproj|solutionrelative:omronfinstcp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u4E94)\u6B27\u59C6\u9F99FINS\u548CCIP\u534F\u8BAE\\\u6E90\u7801\\OmronFinsTcp.Server\\OmronFinsTcp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "OmronFinsTcp.Server\\Program.cs",
+              "ToolTip": "E:\\\u4E0A\u4F4D\u673A\u7CFB\u5217\u8BFE\u7A0B\\\u7B2C\u4E09\u9636\u6BB5 \u4E0A\u4F4D\u673A\u901A\u4FE1\u4E0E\u5E94\u7528\\(\u4E94)\u6B27\u59C6\u9F99FINS\u548CCIP\u534F\u8BAE\\\u6E90\u7801\\OmronFinsTcp.Server\\OmronFinsTcp.Server\\Program.cs",
+              "RelativeToolTip": "OmronFinsTcp.Server\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T10:15:17.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
